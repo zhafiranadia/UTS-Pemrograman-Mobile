@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="campus_fluter_feedback_uts">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/uts-pemrogaman-mobile-main/campus_fluter_feedback_uts.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
